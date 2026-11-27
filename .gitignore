@@ -1,0 +1,32 @@
+# ===== 构建产物 =====
+target/
+dist/
+*.jar
+*.war
+
+# ===== 依赖 =====
+node_modules/
+
+# ===== 第三方工具与素材（约 2GB：ZLMediaKit / FFmpeg / 视频素材，不入库）=====
+# 目录结构见 README「依赖的本地资源」
+tools/
+
+# ===== 运行时产物 =====
+logs/
+*.log
+*.pid
+
+# ===== IDE =====
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db
+
+# ===== 本地覆盖配置 =====
+.env.local
+application-local.yml
